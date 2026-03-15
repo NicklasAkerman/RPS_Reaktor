@@ -2,6 +2,8 @@
 
 Rock Paper Scissors match result tracking application.
 
+![Live matches](https://github.com/NicklasAkerman/RPS_Reaktor/blob/master/Live.png?raw=true)
+
 ## Features
 
 - **Live** - Real-time match streaming (shows immediately)
