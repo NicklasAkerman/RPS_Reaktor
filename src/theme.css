@@ -1,0 +1,248 @@
+/* Theme colors - easy to change in one place */
+:root {
+  --bg-main: #2d3436;
+  --bg-card: #d6dbdc;
+  --accent: #1abc9c;
+  --accent-dark: #16a085;
+  --header-bg: #475c5b;
+  --text-dark: #2d3436;
+  --text-light: #fdfdfd;
+  --text-muted: #b0baba;
+  --table-header: #eceff1;
+
+  /* Move colors */
+  --rock-color: #737d7d;
+  --paper-color: #1abc9c;
+  --scissors-color: #7bccd4;
+  --invalid-color: #e74c3c;
+
+  /* Result colors */
+  --win-color: #1abc9c;
+  --loss-color: #e74c3c;
+  --draw-color: #737d7d;
+}
+
+/* Main container */
+.app-container {
+  background: var(--bg-card);
+  border-radius: 12px;
+  padding: 24px;
+  color: var(--text-dark);
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* Titles */
+.app-title {
+  font-weight: 600;
+  text-align: center;
+}
+
+.title-r {
+  color: var(--rock-color);
+}
+
+.title-p {
+  color: var(--paper-color);
+}
+
+.title-s {
+  color: var(--scissors-color);
+}
+
+.title-league {
+  color: var(--header-bg);
+}
+
+.app-subtitle {
+  color: var(--accent) !important;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* Table styles */
+.table-header {
+  background: var(--header-bg);
+  color: white;
+  padding: 12px 16px;
+  font-weight: 600;
+}
+
+.table-row-even {
+  background: var(--table-header);
+}
+
+/* Move badges */
+.move-badge {
+  color: white !important;
+  font-weight: 600;
+}
+
+.move-rock {
+  background: var(--rock-color) !important;
+}
+
+.move-paper {
+  background: var(--paper-color) !important;
+}
+
+.move-scissors {
+  background: var(--scissors-color) !important;
+}
+
+.move-invalid {
+  background: var(--invalid-color) !important;
+}
+
+/* Winner/Result badges */
+.winner-badge,
+.result-win,
+.result-loss,
+.result-draw,
+.result-no_winner {
+  border: 2px solid !important;
+  font-weight: 700 !important;
+  background: transparent !important;
+  text-align: center;
+}
+
+.winner-badge {
+  border-color: var(--header-bg) !important;
+  color: var(--header-bg) !important;
+  min-width: 60px;
+}
+
+.result-win {
+  border-color: var(--win-color) !important;
+  color: var(--win-color) !important;
+}
+
+.result-loss {
+  border-color: var(--loss-color) !important;
+  color: var(--loss-color) !important;
+}
+
+.result-draw {
+  border-color: var(--header-bg) !important;
+  color: var(--header-bg) !important;
+}
+
+.result-no_winner {
+  border-color: var(--invalid-color) !important;
+  color: var(--invalid-color) !important;
+}
+
+/* Pagination */
+.pagination-box {
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pagination-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.pagination-info {
+  color: var(--text-dark);
+}
+
+.pagination-input {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.page-input input {
+  background: var(--bg-card) !important;
+}
+
+/* Date picker */
+.date-picker-wrapper {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* Player selector */
+.player-selector-wrapper {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* Form inputs */
+.picker-input {
+  background: #d6dbdc;
+}
+
+.picker-input .MuiOutlinedInput-root {
+  background: #d6dbdc;
+}
+
+.picker-input .MuiAutocomplete-paper {
+  background: #d6dbdc;
+}
+
+.picker-input:hover .MuiOutlinedInput-root fieldset,
+.picker-input.Mui-focused .MuiOutlinedInput-root fieldset {
+  border-color: var(--accent) !important;
+}
+
+.picker-input .MuiInputLabel-root.Mui-focused {
+  color: var(--accent) !important;
+}
+
+/* Loading */
+.loading-container {
+  margin-top: 20px;
+  text-align: center;
+  color: var(--text-light);
+}
+
+.loading-text {
+  color: var(--text-muted) !important;
+}
+
+.loading-progress,
+.loading-progress-bar {
+  margin-top: 8px;
+  background-color: var(--header-bg) !important;
+}
+
+.loading-progress-bar .MuiLinearProgress-bar,
+.loading-progress .MuiLinearProgress-bar {
+  background-color: var(--accent) !important;
+}
+
+.loading-more-box {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.loading-more-box .MuiLinearProgress-root {
+  flex: 1;
+}
+
+/* Tab panel */
+.tab-panel {
+  padding-top: 24px;
+}
+
+/* Main tabs */
+.main-tabs {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+/* Error alert */
+.error-alert {
+  margin-bottom: 8px !important;
+}

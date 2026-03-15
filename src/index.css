@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #2D3436;
+  color: #FDFDFD;
+}
+
+#root {
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #1ABC9C !important;
+}
+
+.MuiPaper-root {
+  background: #D6DBDC !important;
+  color: #2D3436 !important;
+}
+
+.MuiTypography-root {
+  color: #2D3436;
+}
+
+.MuiTab-root {
+  color: #2D3436 !important;
+}
+
+.MuiTab-root.Mui-selected {
+  color: #1ABC9C !important;
+}
+
+.MuiTabs-indicator {
+  background-color: #1ABC9C !important;
+}
+
+.MuiButton-root {
+  background: #1ABC9C !important;
+  color: white !important;
+}
+
+.MuiButton-root:hover {
+  background: #16A085 !important;
+}
+
+.MuiButton-outlined {
+  border-color: #1ABC9C !important;
+  color: #1ABC9C !important;
+}
+
+.MuiChip-root {
+  font-weight: 600;
+}
+
+.MuiTextField-root .MuiOutlinedInput-root {
+  background: white;
+}
